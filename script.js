@@ -1,0 +1,1 @@
+document.querySelectorAll(".social").forEach((link)=>{link.addEventListener("pointerdown",()=>link.classList.add("pressed"));link.addEventListener("pointerup",()=>link.classList.remove("pressed"));link.addEventListener("pointerleave",()=>link.classList.remove("pressed"));});
